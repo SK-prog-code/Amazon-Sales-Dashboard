@@ -78,5 +78,6 @@ It can support:
 
 **Amazon's performance is supported by strong Technology sales, growing overall revenue, and particularly strong performance in 2017. The immediate opportunity is to protect this growth while improving profitability through regional optimization, category-level prioritization, and tighter control of shipment costs.**
 
-DASHBOARD
-Amazon_Dashboard.png
+DASHBOARD:
+https://github.com/SK-prog-code/Amazon-Sales-Dashboard/blob/main/Amazon_Dashboard.png
+
